@@ -1,4 +1,4 @@
-# AI Experimentation
+# AI Exploratioin
 
 A hub for my AI-assisted development projects. Each project lives in its own
 repository and is cloned alongside this one for local reference; this README
@@ -11,8 +11,6 @@ point to each project's GitHub home.
 ## Projects
 
 ### File Commander — [BenW1997/File-Browser](https://github.com/BenW1997/File-Browser)
-
-Local path: `file_browser/`
 
 A fully AI-generated Android dual-pane file manager, built foldable-first for
 the Galaxy Z Fold 8: single-pane on the cover screen, expanding to dual panes
@@ -28,7 +26,7 @@ UI-review notes live in the project's `docs/` folder.
 
 ### Ben Wong Portfolio — [BenW1997/BenW1997.github.io](https://github.com/BenW1997/BenW1997.github.io)
 
-Local path: `BenW1997.github.io/` · Live at [benw1997.github.io](https://benw1997.github.io)
+Live at [benw1997.github.io](https://benw1997.github.io)
 
 My personal portfolio and résumé site: a single hand-written HTML/CSS page
 (no framework) hosted on GitHub Pages. About section, an experience timeline
