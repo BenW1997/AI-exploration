@@ -1,4 +1,4 @@
-# AI Exploratioin
+# AI Exploration
 
 A hub for my AI-assisted development projects. Each project lives in its own
 repository and is cloned alongside this one for local reference; this README
